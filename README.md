@@ -17,7 +17,7 @@ Security Groups, Elastic IP, CloudWatch
 
 **Tools:** Linux, Bash, Git, GitHub, AWS CLI
 
-**Currently Building:** Production-ready AWS infrastructure projects 
+**Currently Building:** Production ready AWS infrastructure projects 
 with comprehensive documentation
 
 ### Connect
